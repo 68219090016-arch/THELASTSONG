@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>เพลงปลิว — THE LAST SONG (4 ภาค · 3,200 บท)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">♫ <span>เพลงปลิว<small>THE LAST SONG · 4 UNIVERSES</small></span></div>
+    <nav>
+      <button id="inventoryBtn">ของในมือ (<span id="invCount">0</span>)</button>
+      <button id="coinsBtn">เหรียญ: <span id="coinCount">0</span></button>
+      <button id="shopBtn">ร้านค้า</button>
+      <button id="synthBtn">เล่นดนตรีสด</button>
+      <button id="achieveBtn">ความสำเร็จ</button>
+      <button id="historyBtn">ประวัติ</button>
+      <button id="relationsBtn">ความสัมพันธ์</button>
+      <button id="soundBtn">เปิดเสียง</button>
+      <button id="avatarBtn">ตัวละครเรา</button>
+      <button id="settingsBtn">ตั้งค่า</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="titleScreen">
+      <div class="intro">
+        <small>4 UNIVERSES · 800 CHAPTERS EACH (3,200 TOTAL)</small>
+        <h1>เพลงปลิว</h1>
+        <h3>THE LAST SONG</h3>
+        <p>สี่ภาค สี่โลกที่แยกเรื่องราวกันอย่างชัดเจน<br>ถ่ายทอดบรรยากาศและผู้คนในแต่ละเส้นทางอย่างสมจริง</p>
+        <button class="gold" id="newGame">เริ่มเรื่องราวใหม่</button>
+        <button id="continueBtn">เล่นต่อ</button>
+        <button id="chaptersBtn">เลือกภาคและบท (1–3200)</button>
+      </div>
+      <div class="hero">
+        <div class="moon"></div>
+        <div class="house"></div>
+        <div class="water"></div>
+        <i>เลือกเส้นทางที่ใช่ แล้วค่อย ๆ ก้าวไปทีละบท</i>
+      </div>
+    </section>
+
+    <section id="gameScreen" class="hidden">
+      <div class="meta">
+        <span id="chapterLabel"></span>
+        <span id="locationLabel"></span>
+      </div>
+      <div id="art" class="art">
+        <div id="fxLayer" class="fx-layer"></div>
+        <div id="playerAvatar" class="player-avatar" data-avatar="pianist">
+          <span id="playerAvatarLabel">เรา · ผู้บันทึกเรื่องราว</span>
+        </div>
+        <div id="figure"></div>
+        <span id="caption"></span>
+      </div>
+      <article>
+        <div class="speaker">
+          <b id="speaker"></b>
+          <small id="subtitle"></small>
+        </div>
+        <p id="dialogue"></p>
+        <div id="itemBanner" class="item-banner hidden"></div>
+        <div id="minigameBox" class="minigame-box hidden"></div>
+        <div id="choices" class="choices"></div>
+        <div id="explore" class="choices hidden"></div>
+        <div class="controls">
+          <button id="historyInline">บทสนทนา</button>
+          <button id="skipBtn">ข้ามบทพูด</button>
+          <button id="autoBtn">เล่นอัตโนมัติ: ปิด</button>
+          <button class="gold" id="nextBtn">ต่อไป →</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>THE LAST SONG · 4 UNIVERSES · 3,200 CHAPTERS</span>
+    <span id="saveStatus">พร้อมเริ่มเล่น</span>
+  </footer>
+
+  <div id="modal" class="hidden">
+    <div class="modalbox">
+      <button id="close" aria-label="ปิด">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
